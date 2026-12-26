@@ -1,7 +1,7 @@
 {
- "version": "1.3.0",
- "file": "Hamon-1.3.0.exe",
- "size": 6060544,
- "sig": "88343621773be84fce66a7cb4ceb544c5caaa7c65b7a03fa9f92d602e97d4cf00378cbd18f544baa5bfef4f2ddbb62a87cb642a8ae6942c31ec04bd39ebedc06",
- "notes": "The small player has volume, tabs for Up next, Liked, All songs and Playlists, and a heart on every song."
+ "version": "1.4.0",
+ "file": "Hamon-1.4.0.exe",
+ "size": 9329152,
+ "sig": "3e9fc791d9b6ac52183f678d3de6dd45085e8198b0c18b4bc60ac72c4216b430e2ccb235ce52db85d57f074c8a0344b076e0c0fd2c79e8f9e79b7cefc9862f02",
+ "notes": "Backgrounds and song pictures with GIFs, lyrics, mixes, a fade between songs, and shortcuts that work anywhere."
 }
