@@ -1,0 +1,7 @@
+{
+ "version": "1.2.0",
+ "file": "Hamon-1.2.0.exe",
+ "size": 6005760,
+ "sig": "8b44964be97e3a0a2854e3e0330c37023a73fba464cef32b367d9d90f2642208324a25c060f78595ebcbf99cbcd5175425bb971771ae5259922755ce93a4bb0f",
+ "notes": "Hamon can now update itself."
+}
