@@ -1,7 +1,7 @@
 {
- "version": "1.2.0",
- "file": "Hamon-1.2.0.exe",
- "size": 6005760,
- "sig": "8b44964be97e3a0a2854e3e0330c37023a73fba464cef32b367d9d90f2642208324a25c060f78595ebcbf99cbcd5175425bb971771ae5259922755ce93a4bb0f",
- "notes": "Hamon can now update itself."
+ "version": "1.3.0",
+ "file": "Hamon-1.3.0.exe",
+ "size": 6060544,
+ "sig": "88343621773be84fce66a7cb4ceb544c5caaa7c65b7a03fa9f92d602e97d4cf00378cbd18f544baa5bfef4f2ddbb62a87cb642a8ae6942c31ec04bd39ebedc06",
+ "notes": "The small player has volume, tabs for Up next, Liked, All songs and Playlists, and a heart on every song."
 }
