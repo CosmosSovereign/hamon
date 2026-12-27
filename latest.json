@@ -1,7 +1,7 @@
 {
- "version": "1.4.0",
- "file": "Hamon-1.4.0.exe",
- "size": 9329152,
- "sig": "3e9fc791d9b6ac52183f678d3de6dd45085e8198b0c18b4bc60ac72c4216b430e2ccb235ce52db85d57f074c8a0344b076e0c0fd2c79e8f9e79b7cefc9862f02",
- "notes": "Backgrounds and song pictures with GIFs, lyrics, mixes, a fade between songs, and shortcuts that work anywhere."
+ "version": "1.6.0",
+ "file": "Hamon-1.6.0.exe",
+ "size": 9967104,
+ "sig": "3485ce9fb3da06d995ccd58d238067ef7646ca5da2f1550433f2811e7ff457bbd89b2dc1c66de7445b3b9c439549a04d763ef3e20ff34378e35a815609350303",
+ "notes": "Your phone and PC now keep the same songs, likes, playlists and stats over your Wi-Fi. Connect them in the settings."
 }

@@ -105,3 +105,5 @@
 - zune-jpeg 0.5.19: MIT OR Apache-2.0 OR Zlib (https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg)
 
 The Android version also uses jni-sys and libc (MIT or Apache-2.0).
+
+The sync uses snow (Apache-2.0 or MIT), spake2 (MIT or Apache-2.0), curve25519-dalek (BSD-3-Clause) and other RustCrypto libraries (MIT or Apache-2.0).

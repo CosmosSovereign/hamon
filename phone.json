@@ -1,7 +1,7 @@
 {
- "version": "1.5.0",
- "file": "Hamon-phone-1.5.0.apk",
- "size": 7807956,
- "sig": "a17ffc3e993b058fd94737f6a253f44acb018427a773b3b3cf577e19699bb7efc64ade2a66b13898bc07ce059e535f51e99869539aefe11a266a597323eb5900",
- "notes": "First version for Android"
+ "version": "1.6.0",
+ "file": "Hamon-phone-1.6.0.apk",
+ "size": 8201172,
+ "sig": "67fa3ef0139c629847f2826c1e9cafbb7463990fd30b97e6bb45882394208ce055761f4b9322ba4e55049fc16dfa8843d3fe9e1956924264b084aa8a32434d0a",
+ "notes": "Your phone and PC now keep the same songs, likes, playlists and stats over your Wi-Fi. Connect them in the settings."
 }
