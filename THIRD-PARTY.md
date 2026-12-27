@@ -103,3 +103,5 @@
 - weezl 0.1.12: MIT OR Apache-2.0 (https://github.com/image-rs/weezl)
 - zune-core 0.5.6: MIT OR Apache-2.0 OR Zlib (https://github.com/etemesi254/zune-image)
 - zune-jpeg 0.5.19: MIT OR Apache-2.0 OR Zlib (https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg)
+
+The Android version also uses jni-sys and libc (MIT or Apache-2.0).
