@@ -1,7 +1,7 @@
 {
- "version": "1.6.0",
- "file": "Hamon-phone-1.6.0.apk",
- "size": 8201172,
- "sig": "67fa3ef0139c629847f2826c1e9cafbb7463990fd30b97e6bb45882394208ce055761f4b9322ba4e55049fc16dfa8843d3fe9e1956924264b084aa8a32434d0a",
- "notes": "Your phone and PC now keep the same songs, likes, playlists and stats over your Wi-Fi. Connect them in the settings."
+ "version": "1.6.1",
+ "file": "Hamon-phone-1.6.1.apk",
+ "size": 8205268,
+ "sig": "36e71c801ef6b1a901c75828a5cd7c328b9920bac8eda445d09a828d3624707c2b84f997c3a3b4a46b9adb26aa1ec16cee48965b00faa63ed81caa1efb8b770f",
+ "notes": "Artist and show or game for 17 new songs, and better guesses for the ones you add next."
 }

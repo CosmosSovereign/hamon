@@ -1,7 +1,7 @@
 {
- "version": "1.6.0",
- "file": "Hamon-1.6.0.exe",
- "size": 9967104,
- "sig": "3485ce9fb3da06d995ccd58d238067ef7646ca5da2f1550433f2811e7ff457bbd89b2dc1c66de7445b3b9c439549a04d763ef3e20ff34378e35a815609350303",
- "notes": "Your phone and PC now keep the same songs, likes, playlists and stats over your Wi-Fi. Connect them in the settings."
+ "version": "1.6.1",
+ "file": "Hamon-1.6.1.exe",
+ "size": 9972224,
+ "sig": "e586fc5564912d819d4ac52b157addee5c31e412a353967642312d2c01f0839ad03623bdcf02aeed1eb92b7d8e755c23351560c66e2a5a7e3183a95c7ccda301",
+ "notes": "Artist and show or game for 17 new songs, and better guesses for the ones you add next."
 }
